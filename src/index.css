@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+
+/* Add this to the bottom of your index.css */
+@media (max-width: 767px) {
+  td[data-label]::before {
+    content: attr(data-label);
+    font-weight: bold;
+    display: block;
+    margin-bottom: 0.25rem;
+    color: #374151; /* gray-700 */
+  }
+}
